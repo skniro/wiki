@@ -28,7 +28,7 @@
 - [Introduction aux Meubles de Skniro](./Skniro's%20Furniture/01%20Introducing%20the%20Skniro's%20furniture)
 - [Fonctions](./Skniro's%20Furniture/02%20Function)
 - [Recettes](./Skniro's%20Furniture/03%20Recipe)
-- [Mises à jour](./Skniro's%20Furniture/04%20Update)
+- [Mises à jour](../../players/update%28Changelog%29/01%20Skniro's%20Furniture)
 
 #### Super Apple
 
@@ -45,4 +45,4 @@
 
 - [Introduction à UsefulFood Reborn](./UsefulFood%20Reborn/01%20Introducing%20the%20UsefulFood%20Reborn)
 - [Recettes](./UsefulFood%20Reborn/02%20Recipe)
-- [Mises à jour](./UsefulFood%20Reborn/03%20Update)
+- [Mises à jour](../../players/update%28Changelog%29/02%20UsefulFood%20Reborn)

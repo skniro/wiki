@@ -28,7 +28,7 @@
 - [Skniro 的家具介绍](./Skniro's%20Furniture/01%20Introducing%20the%20Skniro's%20furniture)
 - [功能](./Skniro's%20Furniture/02%20Function)
 - [配方](./Skniro's%20Furniture/03%20Recipe)
-- [更新日志](./Skniro's%20Furniture/04%20Update)
+- [更新日志](../../players/update%28Changelog%29/01%20Skniro's%20Furniture)
 
 #### 超级苹果 (Super Apple)
 
@@ -45,4 +45,4 @@
 
 - [UsefulFood Reborn 介绍](./UsefulFood%20Reborn/01%20Introducing%20the%20UsefulFood%20Reborn)
 - [配方](./UsefulFood%20Reborn/02%20Recipe)
-- [更新日志](./UsefulFood%20Reborn/03%20Update)
+- [更新日志](../../players/update%28Changelog%29/02%20UsefulFood%20Reborn)

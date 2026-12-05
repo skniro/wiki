@@ -1,5 +1,46 @@
 # Update
 
+## Skniro's Furniture 1.7.0  
+
+**Supported Versions:**  
+ `26.3`   
+
+#### Added
+
+- **Mirror**  
+  A functional wall mirror with **real-time reflections** — it renders nearby blocks, block entities and entities in real 3D using offscreen planar reflection, finished with a glass sheen overlay.  
+  Available in **every wood type** (planks and wood variants).
+
+  ![Mirror with real-time reflections](../../img/furniture/mirror_wall.png)
+
+- **Banner-style Decoration**  
+  Dividers, cushions and coffee chairs can now be **dyed and patterned like banners**.  
+  Apply patterns at the **Loom** and dye them with any of the 16 dye colors.  
+  Bed sheets also support decorated surface rendering.
+
+  ![Applying a pattern to a divider at the Loom](../../img/furniture/loom_pattern_divider.png)
+
+  Dyed beds with banner patterns:
+
+  ![Dyed beds with banner patterns](../../img/furniture/dyed_bed_banner_style.png)
+
+
+
+#### Changed
+
+- Upgraded the mirror reflection renderer across Fabric, Forge and NeoForge: off-axis frustum projection, glass sheen overlay and cached reflection textures for better performance.
+- Refactored banner decoration into a single shared component used by all decorated furniture.
+
+#### Fixed
+
+- Fixed the kitchen sink resetting its progress (ContainerData fallthrough overwriting maxProgress).
+- Fixed a potential crash when a block entity is updated without a loaded level (kitchen sink, oven, furniture containers).
+- Fixed plate interaction: using an item on a plate now runs on the server side, respects the interacting hand and no longer duplicates or voids items.
+- Removed per-frame debug log spam from the other cabinet renderer.
+- Fixed the cabinet, glass table, kitchen sink, other cabinet and plate renderers always rendering at full brightness — they now use actual sky light.
+- Empty seat entities (chairs, cushions and sofas) are now automatically discarded, and leftover seat entities are cleaned up when their block is removed.
+- Fixed the default facing of sofas.
+
 ## Skniro's Furniture 1.6.4  
 
  `26.3`   
